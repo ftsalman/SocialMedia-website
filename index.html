@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SocialMedia Website</title>
+    <!-- CSS Links  -->
+     <link rel="stylesheet" href="style.css">
+
+     <!-- Font Links -->
+     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+     <!-- Link Icons -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+
+
+</head>
+<body>
+    
+
+    <nav>
+        <div class="nav-left">
+            <img src="images/logo.png" class="logo">
+            <ul>
+                <li><img src="images/notification.png" ></li>
+                <li><img src="images/inbox.png" alt=""></li>
+                <li><img src="images/video.png" alt=""></li>
+            </ul>
+        </div>
+        <div class="nav-right">
+           
+            <div class="search-input">
+            <img src="images/search.png" alt="" >
+            <input type="text" placeholder="Search">
+          </div>
+            
+          <div class="user-proflie  online" onclick="settingsMenuToggle()">
+                <img src="images/profile-pic.png" class="profile" >
+
+            </div>
+        </div>
+
+
+
+        <!-- select Menu -->
+        
+
+        <div class="selct-menu">
+
+         <div id="dark-btn">
+          <span></span>
+         </div>
+
+
+          <div class="settings-menu-inner">
+
+
+            
+          <div class="user-profile">
+            <img src="images/profile-pic.png" alt="">
+            <div >
+            <p>John Nicholson</p>
+             <a href="#">see your Profile</a>
+            </div>
+          </div>
+          <hr>
+          <div class="user-profile">
+            <img src="images/feedback.png" alt="">
+            <div >
+            <p>John Nicholson</p>
+             <a href="#">Help us to improve the new design</a>
+            </div>
+          </div>
+         <hr>
+
+         <div class="select-links">
+          <img src="images/setting.png" class="settings-img">
+          <a href="#">Settings & Privacy<img src="images/arrow.png"  width="10px"></a>
+         </div>
+
+         <div class="select-links">
+          <img src="images/help.png" class="settings-img">
+          <a href="#">Help & Support<img src="images/arrow.png"  width="10px"></a>
+         </div>
+
+         <div class="select-links">
+          <img src="images/display.png" class="settings-img">
+          <a href="#">Display & Accessibility<img src="images/arrow.png"  width="10px"></a>
+         </div>
+
+         <div class="select-links">
+          <img src="images/logout.png" class="settings-img">
+          <a href="#">Logout<img src="images/arrow.png"  width="10px"></a>
+         </div>
+
+        </div>
+
+        </div>
+
+
+
+    </nav>
+
+   
+
+
+
+    <!--=============================== Closed Navbar=========================== -->
+
+
+        <div class="container">
+            <!-- left Sidebar -->
+            <div class="left-sidebar">
+
+                <div class="imp-links">
+                    <a href="#"><img src="images/news.png" alt="">Latest News</a>
+                    <a href="#"><img src="images/friends.png" alt="">Friends</a>
+                    <a href="#"><img src="images/group.png" alt="">Group</a>
+                    <a href="#"><img src="images/marketplace.png" alt="">Marketplace</a>
+                    <a href="#"><img src="images/watch.png" alt="">Watch</a>
+                    <a href="#">See More</a>
+                </div>
+                
+                <div class="shortcuts-liks">
+                    <p>Your Shortcuts</p>
+                    <a href="#"><img src="images/shortcut-1.png" >Web Developers</a>
+                    <a href="#"><img src="images/shortcut-2.png" >Web Designcourse</a>
+                    <a href="#"><img src="images/shortcut-3.png" >Full stack Development</a>
+                    <a href="#"><img src="images/shortcut-4.png" >Website Experts</a>
+
+                </div>
+                
+                              
+            </div>
+
+           <!-- main contents -->
+            <div class="min-content">
+
+                <div class="story-gallery">
+                  <div class="story story1">
+                    <img src="images/upload.png" id="upload" alt="">
+                    <p>Post Story</p>
+                    
+                  </div>
+
+                  <div class="story story2">
+                    <img src="images/member-1.png" alt="">
+                    <p>Alison</p>
+                  </div>
+
+                  <div class="story story3">
+                    <img src="images/member-2.png" alt="">
+                    <p>Jackson</p>
+                  </div>
+
+                  <div class="story story4">
+                    <img src="images/member-3.png" alt="">
+                    <p>Samona</p>
+                  </div>
+
+                  <div class="story story5">
+                    <img src="images/member-4.png" alt="">
+                    <p>John Doe</p>
+                  </div>
+
+                </div>
+
+                <div class="write-post-container">
+                  <div class="user-profile">
+                    <img src="images/profile-pic.png" alt="">
+                    <div >
+                    <p>John Nicholson</p>
+                     <small>Public <i class="fa-solid fa-sort-down"></i></small>
+                    </div>
+                  </div>
+                  
+                 <div class="post-container-input">
+                  <textarea rows="3" placeholder="What's on Your Mind,John"></textarea>
+                  
+                  <div class="post-links">
+                    <a href="#"><img src="images/live-video.png">Live Video</a>
+                    <a href="#"><img src="images/photo.png">Photo/Video</a>
+                    <a href="#"><img src="images/feeling.png">Feeling/Activity</a>
+
+                    </div>
+                
+                 </div>
+                
+                </div>
+
+                <div class="post-container">
+                  <div class="user-profile">  
+                    <img src="images/profile-pic.png" alt="">
+                    <div>
+                    <p>John Nicholson</p>
+                     <span>Jun 24 2021, 13:40 pm</span>
+                     <p class="post-content">Subscribe <b>@Easy Tutorials</b>Youtube channel watch more videos on website development and Ul/UX designs.  <a href='#'>#EasyTutorials</a> <a href='#'>#Youtube Channel</a></p>
+
+                    </div>
+                    </div>
+
+                    <div class="post-image">
+                      <img src="images/feed-image-1.png" alt="">
+                    </div>
+
+
+                    <div class="image-links">
+
+                      <a href="#"><img src="images/like-blue.png" alt="">120</a>
+                      <a href="#"><img src="images/comments.png" alt=""></a>
+                      <a href=""><img src="images/share.png" alt="">120</a>
+                    </div>
+
+                    
+                    
+                </div>
+
+
+                <div class="post-container">
+                  
+                  <div class="user-profile">
+                    <img src="images/profile-pic.png" alt="">
+                    <div>
+                    <p>John Nicholson</p>
+                     <span>Jun 24 2021, 13:40 pm</span>
+                     <p class="post-content">Subscribe <b>@Easy Tutorials</b>Youtube channel watch more videos on website development and Ul/UX designs.  <a href='#'>#EasyTutorials</a> <a href='#'>#Youtube Channel</a></p>
+
+                    </div>
+                    </div>
+
+                    <div class="post-image">
+                      <img src="images/feed-image-2.png" alt="">
+                    </div>
+
+
+                    <div class="image-links">
+
+                      <a href="#"><img src="images/like-blue.png" alt="">120</a>
+                      <a href="#"><img src="images/comments.png" alt=""></a>
+                      <a href=""><img src="images/share.png" alt="">120</a>
+                    </div>
+
+                    
+                    
+                </div>
+
+
+
+
+                <div class="post-container">
+                  <div class="user-profile">
+                    <img src="images/profile-pic.png" alt="">
+                    <div>
+                    <p>John Nicholson</p>
+                     <span>Jun 24 2021, 13:40 pm</span>
+                     <p class="post-content">Subscribe <b>@Easy Tutorials</b>Youtube channel watch more videos on website development and Ul/UX designs.  <a href='#'>#EasyTutorials</a> <a href='#'>#Youtube Channel</a></p>
+
+                    </div>
+                    </div>
+
+                    <div class="post-image">
+                      <img src="images/feed-image-3.png" alt="">
+                    </div>
+
+
+                    <div class="image-links">
+
+                      <a href="#"><img src="images/like-blue.png" alt="">120</a>
+                      <a href="#"><img src="images/comments.png" alt=""></a>
+                      <a href=""><img src="images/share.png" alt="">120</a>
+                    </div>
+
+                    
+                    
+                </div>
+
+
+                <div class="post-container">
+                  <div class="user-profile">
+                    <img src="images/profile-pic.png" alt="">
+                    <div>
+                    <p>John Nicholson</p>
+                     <span>Jun 24 2021, 13:40 pm</span>
+                     <p class="post-content">Subscribe <b>@Easy Tutorials</b>Youtube channel watch more videos on website development and Ul/UX designs.  <a href='#'>#EasyTutorials</a> <a href='#'>#Youtube Channel</a></p>
+
+                    </div>
+                    </div>
+
+                    <div class="post-image">
+                      <img src="images/feed-image-4.png" alt="">
+                    </div>
+
+
+                    <div class="image-links">
+
+                      <a href="#"><img src="images/like-blue.png" alt="">120</a>
+                      <a href="#"><img src="images/comments.png" alt=""></a>
+                      <a href=""><img src="images/share.png" alt="">120</a>
+                    </div>
+
+                    
+                  </div>
+                  <div class="footer">
+                  <div class="reload-btn">
+                  <button>Load More</button>
+                </div>
+                <p>Copyright@ Easy Tutorials YoutubeChannels</p>
+              </div>
+            </div>
+
+           
+
+            <!-- Right sidebar -->
+            <div class="right-sidebar">
+
+                <div class="sidebar-title">
+                    <h4>Events</h4>
+                    <a href="#">See All</a> 
+                </div>
+                <div class="evnts">
+                   <div class="left-event">
+                    <h4>18</h4>
+                    <span>March</span>
+                   </div>
+                   <div class="right-event">
+                     <h4>SocialMedia</h4>
+                     <span><img src="images/location.png" alt="">willson tech park</span>
+                     <a href="#">More Info</a>
+                   </div>
+
+                </div>
+
+
+                <div class="evnts">
+                    <div class="left-event">
+                     <h4>22</h4>
+                     <span>June</span>
+                    </div>
+                    <div class="right-event">
+                      <h4>MobileMarketing</h4>
+                      <span><img src="images/location.png" alt="">willson tech park</span>
+                      <a href="#">More Info</a>
+                    </div>
+ 
+                 </div>
+
+
+                 <div class="advertisement">
+                    <div class="adv-sidebar">
+                        <h4>Advertisement</h4>
+                        <a href="#">Close</a> 
+                    </div>
+                    <img src="images/advertisement.png" alt="">
+                 </div>
+ 
+                  
+                <div class="sidebar-title">
+                    <h4>Conversation</h4>
+                    <a href="#">Hide Chat</a> 
+                   </div>
+            
+                   <div class="online-list ">
+
+                  <div class=" online">
+                    <img src="images/member-1.png" alt="">
+                  </div>
+                 <p>Alison Mina</p>
+                  </div>
+                  <div class="online-list">
+                  <div class=" online" >
+                    <img src="images/member-2.png" alt="">
+                  </div>
+                  <p>Jackson Aston</p>
+                  </div>
+
+                  <div class="online-list">
+                  <div class="online">
+                    <img src="images/member-3.png" alt="">
+                  </div>
+                  <p>Samona Rose</p>
+                  </div>
+                  <div class="online-list">
+                  <div class="online">
+                    <img src="images/member-4.png" alt="">
+                  </div>
+                  <p>Elon Musk</p>  
+                  </div> 
+
+           
+
+        </div>
+
+  <script src="script.js">
+
+
+  </script>
+</body>
+</html>
